@@ -1,12 +1,11 @@
 export const site = {
   name: 'Aakash Yadav',
-  role: 'Marketing Technology & Growth Engineering',
-  email: 'YOUR_EMAIL@example.com',
-  linkedin: 'https://www.linkedin.com/in/YOUR-LINKEDIN/',
-  github: 'https://github.com/YOUR-GITHUB/',
+  role: 'Marketing Analytics & MarTech Specialist | Tracking, Attribution & Growth',
+  email: 'eraakash@live.com',
+  linkedin: 'https://www.linkedin.com/in/tensorflow-aakash/details/certifications/',
   location: 'Gurugram, India',
   intro:
-    'I work at the intersection of performance marketing, measurement engineering and marketing technology. My focus is making growth systems more measurable, reliable and commercially useful.',
+    'I bring 4.5+ years of experience across marketing analytics, tracking and attribution, working between media, data and technology teams. I build and troubleshoot measurement systems that help businesses understand acquisition performance, improve conversion data quality and make better growth decisions. I am exploring opportunities in Marketing Analytics, MarTech, Tracking & Attribution, and Growth Engineering.',
   capabilities: [
     {
       number: '01',
